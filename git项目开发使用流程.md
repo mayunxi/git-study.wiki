@@ -34,7 +34,9 @@ Release branches：这个分支用来分布新版本。
 这个分支上可以做一些非常小的bug修复，当然，你也可以禁止在这个分支做任何bug的修复工作，而只做版本发布的相关操作，例如设置版本号等操作，那样的话那些发现的小bug就必须放到下一个版本修复了。如果在这个分支上发现了大bug，那么也绝对不能在这个分支上改，需要Featrue分支上改，走正常的流程。
 
 ```
-
+## 总结图
+上面策略最后汇成一张图
+![](https://raw.githubusercontent.com/mayunxi/git_resoure/master/git-model.png)
 [分支管理的策略参考](https://blog.csdn.net/shusheng0007/article/details/80791849#_12)
 
 
