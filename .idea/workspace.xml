@@ -2,7 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="aa6a854d-fbfa-4881-873f-31936690af73" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/git-model@2x.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/git项目开发使用流程.md" beforeDir="false" afterPath="$PROJECT_DIR$/git项目开发使用流程.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -17,8 +16,8 @@
         <entry file="file://$PROJECT_DIR$/git项目开发使用流程.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="420">
-                <caret line="28" column="9" lean-forward="true" selection-start-line="28" selection-start-column="9" selection-end-line="28" selection-end-column="9" />
+              <first_editor relative-caret-position="562">
+                <caret line="47" column="4" selection-start-line="47" selection-start-column="4" selection-end-line="47" selection-end-column="4" />
               </first_editor>
               <second_editor />
             </state>
@@ -92,12 +91,12 @@
       <option name="presentableId" value="Default" />
       <updated>1559275372720</updated>
       <workItem from="1559275374765" duration="1273000" />
-      <workItem from="1559291355900" duration="7989000" />
+      <workItem from="1559291355900" duration="8280000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="9262000" />
+    <option name="totallyTimeSpent" value="9553000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="448" y="24" width="1472" height="1056" extended-state="4" />
@@ -133,8 +132,8 @@
     <entry file="file://$PROJECT_DIR$/git项目开发使用流程.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="420">
-            <caret line="28" column="9" lean-forward="true" selection-start-line="28" selection-start-column="9" selection-end-line="28" selection-end-column="9" />
+          <first_editor relative-caret-position="562">
+            <caret line="47" column="4" selection-start-line="47" selection-start-column="4" selection-end-line="47" selection-end-column="4" />
           </first_editor>
           <second_editor />
         </state>
