@@ -1,4 +1,4 @@
-### 第一步
+### 第一步　开发分支
 ```
 git clone 分支地址 （拉取远端分支到本地）
 git checkout -b develop  （创建并切换到develop分支，作为开发分支，平行于master分支。）//GitHub官网上面的个人仓库是没有直接创建分支的按钮操作
@@ -6,7 +6,7 @@ git add .
 git commit -m"create delelop branch"
 git push origin develop:develop         (在远端建立开发分支)
 ```
-### 第二步
+### 第二步　功能分支
 ```
 git checkout -b feature_xxx (创建并切换到feature_xxx分支,这种分支和我们程序员日常开发最为密切，称作功能分支。必须从develop分支创建，完成后合并回develop分支
 在这个分支上进行开发，开发完成后，推送到远端
@@ -21,7 +21,7 @@ git branch -d feature_xxx
 ．
 N个功能开发完成，可以发布一版程序时
 ```
-### 第三步
+### 第三步　版本分支
 ```
 git checkout develop  //切换到开发分支
 git pull origin develop:develop　//远端分支develop更新到本地develop
