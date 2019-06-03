@@ -43,7 +43,7 @@ Release branches：这个分支用来分布新版本。
 ## 常见问题
 ### 1.更新本地代码
 ```
-git pull
+git pull (相当于git pull orgin 当前分支:当前分支)
 ```
 ### 2.本地分支和远程分支存在冲突
 * 当push时和远端存在冲突，怎么查看存在冲突
