@@ -1,3 +1,17 @@
+## git版本控制系统
+![](https://github.com/mayunxi/git_resoure/blob/master/683090701_88630.jpg?raw=true)
+Workspace：工作区
+
+Index/Stage：暂存区，也叫索引
+
+Repository：仓库区（或本地仓库），也存储库
+
+Remote：远程仓库
+
+原文链接：https://www.yiibai.com/git/
+
+
+
 ### 第一步　开发分支
 ```
 git clone 分支地址 （拉取远端分支到本地）
@@ -19,7 +33,7 @@ git branch -d feature_xxx
 ．
 ．
 ．
-N个功能开发完成，可以发布一版程序时
+N个功能开发完成，可以进行下一步进行版本发布
 ```
 ### 第三步　版本分支
 ```
@@ -29,21 +43,40 @@ git checkout -b release-v1.0
 git add .
 git commit -m"create releasev1.0"
 git push origin release-v1.0:release-v1.0
+测试通过后程序发布，远端合并到master分支，并打上标签1.0，并合并到develop分支，然后本地删除本分支并更新master分支和develop分支
+git checkout master (Switched to branch 'master')
+git pull
+git checkout delelop
+git pull 
+git branch -d releasev1.0
 Release branches：这个分支用来分布新版本。
 从develop分支创建，完成后合并回develop与master分支。
 这个分支上可以做一些非常小的bug修复，当然，你也可以禁止在这个分支做任何bug的修复工作，而只做版本发布的相关操作，例如设置版本号等操作，那样的话那些发现的小bug就必须放到下一个版本修复了。如果在这个分支上发现了大bug，那么也绝对不能在这个分支上改，需要Featrue分支上改，走正常的流程。
 
 ```
+### 紧急修复分支
+Hotfix branches：这个分支主要为修复线上特别紧急的bug准备的。必须从master分支创建，完成后合并回develop与master分支。
+```
+git checkout master  //切换到主分支
+git checkout -b hotfix-v1.0.1 （创建并切换到hotfix-v1.0.1分支)
+修复bug后，然后修改版本号，发布新版本。将这个分支分别合并回了develop与master分支后删除这个分支．
+git add .
+git commit -m"create releasev1.0"
+git push origin release-v1.0:release-v1.0
+
+```
 ## 总结图
 上面策略最后汇成一张图
 ![](https://raw.githubusercontent.com/mayunxi/git_resoure/master/git-model.png)
-[分支管理的策略参考](https://blog.csdn.net/shusheng0007/article/details/80791849#_12)
 
+[分支管理的策略参考1](https://blog.csdn.net/shusheng0007/article/details/80791849#_12)
+
+[分支管理的策略参考2](https://nvie.com/posts/a-successful-git-branching-model/)
 
 ## 常见问题
 ### 1.更新本地代码
 ```
-git pull (相当于git pull orgin 当前分支:当前分支)
+git pull (git pull <远程主机名> <远程分支名>:<本地分支名>)
 ```
 ### 2.本地分支和远程分支存在冲突
 * 当push时和远端存在冲突，怎么查看存在冲突
