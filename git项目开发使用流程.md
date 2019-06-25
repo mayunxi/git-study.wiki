@@ -67,7 +67,7 @@ git push origin release-v1.0:release-v1.0
 ```
 ## 总结图
 上面策略最后汇成一张图
-![](https://raw.githubusercontent.com/mayunxi/git_resoure/master/git-model.png?token=AKNK5HLXRWO7XLY2JRR3NAS5BMYJK)
+![](https://github.com/mayunxi/git_resoure/blob/master/git-model.png)
 
 [分支管理的策略参考1](https://blog.csdn.net/shusheng0007/article/details/80791849#_12)
 
