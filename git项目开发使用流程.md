@@ -1,5 +1,5 @@
 ## git版本控制系统
-![](https://github.com/mayunxi/git_resoure/blob/master/683090701_88630.jpg?raw=true)
+![](https://github.com/mayunxi/git_resoure/blob/master/683090701_88630.jpg)
 Workspace：工作区
 
 Index/Stage：暂存区，也叫索引
