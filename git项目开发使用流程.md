@@ -47,7 +47,7 @@ git push origin release-v1.0:release-v1.0
 git checkout master (Switched to branch 'master')
 git pull
 git checkout delelop
-git pull 
+git pull origin develop:develop 
 git branch -d releasev1.0
 Release branches：这个分支用来分布新版本。
 从develop分支创建，完成后合并回develop与master分支。
