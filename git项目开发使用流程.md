@@ -77,6 +77,8 @@ git push origin release-v1.0:release-v1.0
 ### 1.更新本地代码
 ```
 git pull (git pull <远程主机名> <远程分支名>:<本地分支名>)
+
+git pull origin develop:develop
 ```
 ### 2.本地分支和远程分支存在冲突
 * 当push时和远端存在冲突，怎么查看存在冲突
