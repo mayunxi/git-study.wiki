@@ -81,6 +81,7 @@ git pull (git pull <远程主机名> <远程分支名>:<本地分支名>)
 git pull origin develop:develop
 ```
 ### 2.本地分支和远程分支存在冲突
+
 造成这种的原因可能是别人在你pull后由提交了新的，其中和你修改了同一个文件，导致冲突．
 * 当push时和远端存在冲突，怎么查看存在冲突
 
@@ -127,3 +128,17 @@ stfz@stfz-desktop:~/myworkspace/gitlab/fz001-compareserver$ git branch -vv
 
 ```
 可以看出MD5为c3cbfb8的是develop分支，所以release-v4.4来源于develop
+### 冲突
+* 冲突说明：我们可以直接查看readme.txt的内容：
+```
+Git is a distributed version control system.
+Git is free software distributed under the GPL.
+Git has a mutable index called stage.
+Git tracks changes of files.
+<<<<<<< HEAD
+Creating a new branch is quick & simple.
+=======
+Creating a new branch is quick AND simple.
+>>>>>>> feature1
+```
+Git用<<<<<<<，=======，>>>>>>>标记出不同分支的内容，<<<<<<<和=======之间是源分支的，=======和>>>>>>>之间是目标分支的
