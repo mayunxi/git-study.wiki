@@ -104,3 +104,25 @@ git rm -r --cached .
 git add .
 git commit -m 'update .gitignore'
 ```
+### 4. 常用
+* 删除远程分支：git push origin --delete 分支名（remotes/origin/分支名）
+* 查看分支来源：git reflog show [branch name]
+```
+stfz@stfz-desktop:~/myworkspace/gitlab/fz001-compareserver$ git reflog show release-v4.4
+160f50a release-v4.4@{0}: commit: update
+093d126 release-v4.4@{1}: commit: confid
+e4af96c release-v4.4@{2}: commit: v4.4
+c3cbfb8 release-v4.4@{3}: branch: Created from HEAD
+
+```
+上面可以看出release-v4.4分支第一次创建，MD5值的前七位为c3cbfb8，下面找下这个来源：
+```
+stfz@stfz-desktop:~/myworkspace/gitlab/fz001-compareserver$ git branch -vv
+  develop       c3cbfb8 add note
+  feature_no_DB cfb64a2 no_db
+  master        f554dc1 [origin/master] first commit
+  release-v4.3  12e6409 readme.md
+* release-v4.4  160f50a update
+
+```
+可以看出MD5为c3cbfb8的是develop分支，所以release-v4.4来源于develop
