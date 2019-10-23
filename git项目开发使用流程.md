@@ -27,7 +27,10 @@ git checkout -b feature_xxx (创建并切换到feature_xxx分支,这种分支和
 git add .
 git commit -m “feature_xxx　done”
 git push origin feature_xxx:feature_xxx
+```
 远端确认开发没有问题合并到develop分支，并删除远端分支feature_xxx，本地feature_xxx也删除
+
+```
 git branch -d feature_xxx
 到此此功能开发完成
 ．
@@ -129,7 +132,7 @@ stfz@stfz-desktop:~/myworkspace/gitlab/fz001-compareserver$ git branch -vv
 ```
 可以看出MD5为c3cbfb8的是develop分支，所以release-v4.4来源于develop
 ### 冲突
-* 冲突说明：我们可以直接查看readme.txt的内容：
+* gitlab冲突说明：我们可以直接查看readme.txt的内容：
 ```
 Git is a distributed version control system.
 Git is free software distributed under the GPL.
@@ -141,4 +144,4 @@ Creating a new branch is quick & simple.
 Creating a new branch is quick AND simple.
 >>>>>>> feature1
 ```
-Git用<<<<<<<，=======，>>>>>>>标记出不同分支的内容，<<<<<<<和=======之间是源分支的，=======和>>>>>>>之间是目标分支的
+Git用<<<<<<<，=======，>>>>>>>标记出不同分支的内容，<<<<<<<和=======之间是目标分支的，=======和>>>>>>>之间是源分支的(github是反着的)
