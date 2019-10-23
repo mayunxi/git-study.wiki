@@ -81,6 +81,7 @@ git pull (git pull <远程主机名> <远程分支名>:<本地分支名>)
 git pull origin develop:develop
 ```
 ### 2.本地分支和远程分支存在冲突
+造成这种的原因可能是别人在你pull后由提交了新的，其中和你修改了同一个文件，导致冲突．
 * 当push时和远端存在冲突，怎么查看存在冲突
 
 git fetch 从远程获取最新到本地，不会自动merge(git pull 会自动合并)，如下指令：
