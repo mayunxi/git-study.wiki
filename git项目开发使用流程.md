@@ -1,5 +1,6 @@
 ## git版本控制系统
-![](https://github.com/mayunxi/git_resoure/blob/master/683090701_88630.jpg)
+![](https://upload-images.jianshu.io/upload_images/21440240-b3ac89d8663b7a81.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 Workspace：工作区
 
 Index/Stage：暂存区，也叫索引
@@ -70,7 +71,8 @@ git push origin release-v1.0:release-v1.0
 ```
 ## 总结图
 上面策略最后汇成一张图
-![](https://github.com/mayunxi/git_resoure/blob/master/git-model.png)
+![git-model.png](https://upload-images.jianshu.io/upload_images/21440240-8ec094880d5bfee2.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 
 [分支管理的策略参考1](https://blog.csdn.net/shusheng0007/article/details/80791849#_12)
 
